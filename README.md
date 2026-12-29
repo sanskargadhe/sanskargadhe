@@ -10,6 +10,20 @@ I'm a final-year B.Tech Electronics and Communication Engineering student in Nag
 <table>
 <tr>
 <td width="50%" valign="top">
+<img src="laptop.svg" alt="" width="100%">
+<h3>Laptop Price Prediction</h3>
+<p>Predicts laptop prices from specifications with a neural network, in a Streamlit app.</p>
+<p><em>TensorFlow, Keras, Streamlit</em><br><a href="https://github.com/sanskargadhe/Laptop_Price_Predictor">View the code</a></p>
+</td>
+<td width="50%" valign="top">
+<img src="bank.svg" alt="" width="100%">
+<h3>Bank Management System</h3>
+<p>Handles accounts, deposits, withdrawals and audit logs, with an admin panel.</p>
+<p><em>Python, Streamlit, PostgreSQL</em><br><a href="https://github.com/sanskargadhe/Bank-Management-System">View the code</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <img src="mobile.svg" alt="" width="100%">
 <h3>Mobile Sales Dashboard</h3>
 <p>Tracks 5+ KPIs, including revenue, sales growth and product performance, across 3 regions.</p>
@@ -34,20 +48,6 @@ I'm a final-year B.Tech Electronics and Communication Engineering student in Nag
 <h3>Pharmaceutical Sales Analysis</h3>
 <p>Uses time-series analysis on 1,000+ drug sales records to find seasonal demand across 8 categories.</p>
 <p><em>Time-series analysis</em></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<img src="laptop.svg" alt="" width="100%">
-<h3>Laptop Price Prediction</h3>
-<p>Predicts laptop prices from specifications with a neural network, in a Streamlit app.</p>
-<p><em>TensorFlow, Keras, Streamlit</em><br><a href="https://github.com/sanskargadhe/Laptop_Price_Predictor">View the code</a></p>
-</td>
-<td width="50%" valign="top">
-<img src="bank.svg" alt="" width="100%">
-<h3>Bank Management System</h3>
-<p>Handles accounts, deposits, withdrawals and audit logs, with an admin panel.</p>
-<p><em>Python, Streamlit, PostgreSQL</em><br><a href="https://github.com/sanskargadhe/Bank-Management-System">View the code</a></p>
 </td>
 </tr>
 </table>
